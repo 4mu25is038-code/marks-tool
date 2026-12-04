@@ -1,1 +1,8 @@
+<<<<<<< Updated upstream
 my self sushi,i am student,mobile number = 8904006566
+=======
+my self sushi 
+i am student
+studying in MRIT collage
+mobile number = 8904006566
+>>>>>>> Stashed changes
